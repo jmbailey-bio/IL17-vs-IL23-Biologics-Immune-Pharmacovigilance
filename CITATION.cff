@@ -9,6 +9,7 @@ authors:
     email: jacob.michael.bailey@gmail.com
 date-released: "2026-12-07"
 version: "1.0.0"
+doi: "10.5281/zenodo.24943469"
 license: MIT
 repository-code: "https://github.com/jmbailey-bio/IL17-vs-IL23-Biologics-Immune-Pharmacovigilance"
 keywords:

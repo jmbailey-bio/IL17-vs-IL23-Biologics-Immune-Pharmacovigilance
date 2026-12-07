@@ -1,8 +1,10 @@
 # Comparative Pharmacovigilance and FDA Label Alignment of IL-17 Versus IL-23 Biologics Across Immune-Mediated Inflammatory Diseases
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24943469.svg)](https://doi.org/10.5281/zenodo.24943469)
 [![Verified Reproducible](https://github.com/jmbailey-bio/IL17-vs-IL23-Biologics-Immune-Pharmacovigilance/actions/workflows/verify.yml/badge.svg)](https://github.com/jmbailey-bio/IL17-vs-IL23-Biologics-Immune-Pharmacovigilance/actions/workflows/verify.yml)
 
 **Author:** Jacob M. Bailey, Independent Researcher ([ORCID: 0009-0000-6433-5772](https://orcid.org/0009-0000-6433-5772))  
+**DOI:** [10.5281/zenodo.24943469](https://doi.org/10.5281/zenodo.24943469)  
 **Date:** December 7, 2026  
 **License:** MIT  
 

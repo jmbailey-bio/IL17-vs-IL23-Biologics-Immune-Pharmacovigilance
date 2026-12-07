@@ -2,7 +2,7 @@
 
 **Author:** Jacob M. Bailey, Independent Researcher  
 **ORCID:** [0009-0000-6433-5772](https://orcid.org/0009-0000-6433-5772) | **Contact:** jacob.michael.bailey@gmail.com  
-**Date:** December 7, 2026  
+**Date:** December 7, 2026 | **DOI:** [10.5281/zenodo.24943469](https://doi.org/10.5281/zenodo.24943469)  
 **Repository:** [https://github.com/jmbailey-bio/IL17-vs-IL23-Biologics-Immune-Pharmacovigilance](https://github.com/jmbailey-bio/IL17-vs-IL23-Biologics-Immune-Pharmacovigilance)  
 **Keywords:** IL-17 inhibitors, IL-23 p19 inhibitors, pharmacovigilance, ClinicalTrials.gov, Open Targets FAERS, DailyMed SPL, mucocutaneous candidiasis, inflammatory bowel disease, suicidal ideation, hepatotoxicity
 
