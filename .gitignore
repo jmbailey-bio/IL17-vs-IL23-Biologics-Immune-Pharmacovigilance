@@ -1,0 +1,10 @@
+.cache/
+__pycache__/
+*.pyc
+.DS_Store
+PI_Outreach_Email_Draft.md
+proof_pages/
+*.tmp
+RIGOR_SCORE.json
+REVIEWER2_REDTEAM_CHECKLIST.md
+REVIEWER2_REDTEAM_REPORT.json

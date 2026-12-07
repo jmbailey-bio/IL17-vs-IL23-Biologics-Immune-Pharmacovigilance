@@ -1,0 +1,32 @@
+cff-version: 1.2.0
+message: "If you use these data, scripts, or findings, please cite this work as below."
+type: software
+title: "Comparative Pharmacovigilance and FDA Label Alignment of IL-17 Versus IL-23 Biologics Across Immune-Mediated Inflammatory Diseases"
+authors:
+  - family-names: Bailey
+    given-names: Jacob M.
+    orcid: "https://orcid.org/0009-0000-6433-5772"
+    email: jacob.michael.bailey@gmail.com
+date-released: "2026-12-07"
+version: "1.0.0"
+license: MIT
+repository-code: "https://github.com/jmbailey-bio/IL17-vs-IL23-Biologics-Immune-Pharmacovigilance"
+keywords:
+  - IL-17 inhibitors
+  - IL-23 p19 inhibitors
+  - secukinumab
+  - ixekizumab
+  - brodalumab
+  - bimekizumab
+  - guselkumab
+  - risankizumab
+  - tildrakizumab
+  - mirikizumab
+  - pharmacovigilance
+  - ClinicalTrials.gov
+  - Open Targets
+  - FDA FAERS
+  - DailyMed SPL
+  - mucocutaneous candidiasis
+  - inflammatory bowel disease
+  - hepatotoxicity

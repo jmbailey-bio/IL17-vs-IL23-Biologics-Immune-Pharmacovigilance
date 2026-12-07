@@ -1,0 +1,54 @@
+drug,chembl_id,drug_class,subclass,role,total_sig_rows,critical_llr,broad_class,domain,domain_row_count,domain_pct_of_rows,domain_report_sum,max_llr,top_term,cross_drug_collision_count,cross_drug_collisions,class_level_synonyms,short_aact_abbrevs
+secukinumab,CHEMBL1743068,IL-17,IL-17A,Primary,17,378.29585309146205,INDICATION_OR_ADMIN_CONFOUNDING,Device / Access / Efficacy / Admin,2,11.76,1264,889.9,therapeutic product effect incomplete,0,,anti-il-17[AACT],sec[AACT]
+secukinumab,CHEMBL1743068,IL-17,IL-17A,Primary,17,378.29585309146205,INDICATION_OR_ADMIN_CONFOUNDING,Indication / Underlying Disease,11,64.71,14219,6810.23,psoriasis,0,,anti-il-17[AACT],sec[AACT]
+secukinumab,CHEMBL1743068,IL-17,IL-17A,Primary,17,378.29585309146205,ORGAN_OR_CLASS_TOXICITY,Cutaneous / Hypersensitivity / Autoimmune,1,5.88,1406,610.98,pruritus,0,,anti-il-17[AACT],sec[AACT]
+secukinumab,CHEMBL1743068,IL-17,IL-17A,Primary,17,378.29585309146205,ORGAN_OR_CLASS_TOXICITY,Other Organ / Systemic,1,5.88,1487,399.92,malaise,0,,anti-il-17[AACT],sec[AACT]
+secukinumab,CHEMBL1743068,IL-17,IL-17A,Primary,17,378.29585309146205,ORGAN_OR_CLASS_TOXICITY,Serious / Opportunistic / Other Infection,2,11.76,1629,634.28,nasopharyngitis,0,,anti-il-17[AACT],sec[AACT]
+ixekizumab,CHEMBL1743034,IL-17,IL-17A,Primary,16,84.98698771744239,INDICATION_OR_ADMIN_CONFOUNDING,Device / Access / Efficacy / Admin,2,12.5,182,339.55,therapy interrupted,0,,,ixe[AACT]
+ixekizumab,CHEMBL1743034,IL-17,IL-17A,Primary,16,84.98698771744239,INDICATION_OR_ADMIN_CONFOUNDING,Indication / Underlying Disease,1,6.25,416,419.68,psoriasis,0,,,ixe[AACT]
+ixekizumab,CHEMBL1743034,IL-17,IL-17A,Primary,16,84.98698771744239,ORGAN_OR_CLASS_TOXICITY,Injection-Site / Infusion,7,43.75,1999,611.61,injection site reaction,0,,,ixe[AACT]
+ixekizumab,CHEMBL1743034,IL-17,IL-17A,Primary,16,84.98698771744239,ORGAN_OR_CLASS_TOXICITY,Other Organ / Systemic,3,18.75,126,95.61,dyspnoea,0,,,ixe[AACT]
+ixekizumab,CHEMBL1743034,IL-17,IL-17A,Primary,16,84.98698771744239,ORGAN_OR_CLASS_TOXICITY,Serious / Opportunistic / Other Infection,3,18.75,388,124.31,ear infection,0,,,ixe[AACT]
+brodalumab,CHEMBL1742996,IL-17,IL-17RA,Primary,32,6.483422827425329,INDICATION_OR_ADMIN_CONFOUNDING,Device / Access / Efficacy / Admin,2,6.25,13,22.29,therapy interrupted,0,,,
+brodalumab,CHEMBL1742996,IL-17,IL-17RA,Primary,32,6.483422827425329,INDICATION_OR_ADMIN_CONFOUNDING,Indication / Underlying Disease,10,31.25,104,62.51,psoriasis,0,,,
+brodalumab,CHEMBL1742996,IL-17,IL-17RA,Primary,32,6.483422827425329,ORGAN_OR_CLASS_TOXICITY,Candidiasis / Fungal,2,6.25,6,11.88,mucocutaneous candidiasis,0,,,
+brodalumab,CHEMBL1742996,IL-17,IL-17RA,Primary,32,6.483422827425329,ORGAN_OR_CLASS_TOXICITY,Cutaneous / Hypersensitivity / Autoimmune,4,12.5,15,11.75,collagen-vascular disease,0,,,
+brodalumab,CHEMBL1742996,IL-17,IL-17RA,Primary,32,6.483422827425329,ORGAN_OR_CLASS_TOXICITY,Hepatobiliary / DILI,1,3.12,3,7.54,hepatic cytolysis,0,,,
+brodalumab,CHEMBL1742996,IL-17,IL-17RA,Primary,32,6.483422827425329,ORGAN_OR_CLASS_TOXICITY,Lymphoma / Malignancy,3,9.38,12,29.95,cutaneous lymphoma,0,,,
+brodalumab,CHEMBL1742996,IL-17,IL-17RA,Primary,32,6.483422827425329,ORGAN_OR_CLASS_TOXICITY,Other Organ / Systemic,5,15.62,12,14.59,cirrhosis alcoholic,0,,,
+brodalumab,CHEMBL1742996,IL-17,IL-17RA,Primary,32,6.483422827425329,ORGAN_OR_CLASS_TOXICITY,Psychiatric / SIB,2,6.25,27,16.05,suicidal ideation,0,,,
+brodalumab,CHEMBL1742996,IL-17,IL-17RA,Primary,32,6.483422827425329,ORGAN_OR_CLASS_TOXICITY,Serious / Opportunistic / Other Infection,3,9.38,11,8.72,urinary tract infection staphylococcal,0,,,
+bimekizumab,CHEMBL4297700,IL-17,IL-17A/F,Primary,40,9.75688248278675,INDICATION_OR_ADMIN_CONFOUNDING,Device / Access / Efficacy / Admin,9,22.5,737,1566.09,product dose omission issue,0,,,bkz[AACT]
+bimekizumab,CHEMBL4297700,IL-17,IL-17A/F,Primary,40,9.75688248278675,INDICATION_OR_ADMIN_CONFOUNDING,Indication / Underlying Disease,4,10.0,854,1515.18,hidradenitis,0,,,bkz[AACT]
+bimekizumab,CHEMBL4297700,IL-17,IL-17A/F,Primary,40,9.75688248278675,ORGAN_OR_CLASS_TOXICITY,Candidiasis / Fungal,4,10.0,124,154.07,oral candidiasis,0,,,bkz[AACT]
+bimekizumab,CHEMBL4297700,IL-17,IL-17A/F,Primary,40,9.75688248278675,ORGAN_OR_CLASS_TOXICITY,Cutaneous / Hypersensitivity / Autoimmune,2,5.0,89,46.96,acne,0,,,bkz[AACT]
+bimekizumab,CHEMBL4297700,IL-17,IL-17A/F,Primary,40,9.75688248278675,ORGAN_OR_CLASS_TOXICITY,Injection-Site / Infusion,3,7.5,162,81.17,injection site pain,0,,,bkz[AACT]
+bimekizumab,CHEMBL4297700,IL-17,IL-17A/F,Primary,40,9.75688248278675,ORGAN_OR_CLASS_TOXICITY,Other Organ / Systemic,16,40.0,87,41.34,dyspnoea,0,,,bkz[AACT]
+bimekizumab,CHEMBL4297700,IL-17,IL-17A/F,Primary,40,9.75688248278675,ORGAN_OR_CLASS_TOXICITY,Serious / Opportunistic / Other Infection,2,5.0,19,12.68,oral herpes,0,,,bkz[AACT]
+guselkumab,CHEMBL2364648,IL-23,IL-23p19,Primary,13,41.581231860142,INDICATION_OR_ADMIN_CONFOUNDING,Device / Access / Efficacy / Admin,6,46.15,930,1910.1,product dose omission issue,0,,,gus[AACT]
+guselkumab,CHEMBL2364648,IL-23,IL-23p19,Primary,13,41.581231860142,INDICATION_OR_ADMIN_CONFOUNDING,Indication / Underlying Disease,2,15.38,363,389.71,psoriasis,0,,,gus[AACT]
+guselkumab,CHEMBL2364648,IL-23,IL-23p19,Primary,13,41.581231860142,ORGAN_OR_CLASS_TOXICITY,Cutaneous / Hypersensitivity / Autoimmune,1,7.69,3,55.96,drug hypersensitivity,0,,,gus[AACT]
+guselkumab,CHEMBL2364648,IL-23,IL-23p19,Primary,13,41.581231860142,ORGAN_OR_CLASS_TOXICITY,Other Organ / Systemic,4,30.77,113,51.78,nausea,0,,,gus[AACT]
+risankizumab,CHEMBL3990029,IL-23,IL-23p19,Primary,14,14.03517095420284,INDICATION_OR_ADMIN_CONFOUNDING,Device / Access / Efficacy / Admin,4,28.57,59,42.13,therapeutic response shortened,0,,,risa[AACT]; rzb[AACT]
+risankizumab,CHEMBL3990029,IL-23,IL-23p19,Primary,14,14.03517095420284,INDICATION_OR_ADMIN_CONFOUNDING,Indication / Underlying Disease,3,21.43,156,256.35,psoriasis,0,,,risa[AACT]; rzb[AACT]
+risankizumab,CHEMBL3990029,IL-23,IL-23p19,Primary,14,14.03517095420284,INDICATION_OR_ADMIN_CONFOUNDING,Indication / Underlying IBD,1,7.14,3,14.74,stoma creation,0,,,risa[AACT]; rzb[AACT]
+risankizumab,CHEMBL3990029,IL-23,IL-23p19,Primary,14,14.03517095420284,ORGAN_OR_CLASS_TOXICITY,Cutaneous / Hypersensitivity / Autoimmune,1,7.14,26,91.46,dermatitis exfoliative generalised,0,,,risa[AACT]; rzb[AACT]
+risankizumab,CHEMBL3990029,IL-23,IL-23p19,Primary,14,14.03517095420284,ORGAN_OR_CLASS_TOXICITY,Lymphoma / Malignancy,1,7.14,7,26.86,cutaneous t-cell lymphoma,0,,,risa[AACT]; rzb[AACT]
+risankizumab,CHEMBL3990029,IL-23,IL-23p19,Primary,14,14.03517095420284,ORGAN_OR_CLASS_TOXICITY,Psychiatric / SIB,1,7.14,6,15.77,feeling of despair,0,,,risa[AACT]; rzb[AACT]
+risankizumab,CHEMBL3990029,IL-23,IL-23p19,Primary,14,14.03517095420284,ORGAN_OR_CLASS_TOXICITY,Serious / Opportunistic / Other Infection,3,21.43,35,26.43,covid-19,0,,,risa[AACT]; rzb[AACT]
+tildrakizumab,CHEMBL2108681,IL-23,IL-23p19,Primary,2,9.15956246100609,INDICATION_OR_ADMIN_CONFOUNDING,Indication / Underlying Disease,1,50.0,8,13.12,psoriasis,0,,,tild[AACT]
+tildrakizumab,CHEMBL2108681,IL-23,IL-23p19,Primary,2,9.15956246100609,ORGAN_OR_CLASS_TOXICITY,Serious / Opportunistic / Other Infection,1,50.0,2,10.47,west nile viral infection,0,,,tild[AACT]
+mirikizumab,CHEMBL3990014,IL-23,IL-23p19,Primary,0,0.0,NO_SIGNIFICANT_ROWS,Reporting Lag / Zero Significant LLR Rows,0,0.0,0,0.0,,0,,,
+ustekinumab,CHEMBL1201835,IL-12/23,IL-12/23p40,Reference,36,339.8168642545643,INDICATION_OR_ADMIN_CONFOUNDING,Device / Access / Efficacy / Admin,5,13.89,3328,831.85,product dose omission issue,0,,anti-il-12/23[AACT],sb17[AACT]; ust[AACT]
+ustekinumab,CHEMBL1201835,IL-12/23,IL-12/23p40,Reference,36,339.8168642545643,INDICATION_OR_ADMIN_CONFOUNDING,Indication / Underlying Disease,11,30.56,7188,2178.49,psoriasis,0,,anti-il-12/23[AACT],sb17[AACT]; ust[AACT]
+ustekinumab,CHEMBL1201835,IL-12/23,IL-12/23p40,Reference,36,339.8168642545643,INDICATION_OR_ADMIN_CONFOUNDING,Indication / Underlying IBD,2,5.56,1500,2254.24,crohn's disease,0,,anti-il-12/23[AACT],sb17[AACT]; ust[AACT]
+ustekinumab,CHEMBL1201835,IL-12/23,IL-12/23p40,Reference,36,339.8168642545643,ORGAN_OR_CLASS_TOXICITY,Cutaneous / Hypersensitivity / Autoimmune,6,16.67,3960,1304.91,pemphigus,0,,anti-il-12/23[AACT],sb17[AACT]; ust[AACT]
+ustekinumab,CHEMBL1201835,IL-12/23,IL-12/23p40,Reference,36,339.8168642545643,ORGAN_OR_CLASS_TOXICITY,Hepatobiliary / DILI,1,2.78,747,753.82,hepatic enzyme increased,0,,anti-il-12/23[AACT],sb17[AACT]; ust[AACT]
+ustekinumab,CHEMBL1201835,IL-12/23,IL-12/23p40,Reference,36,339.8168642545643,ORGAN_OR_CLASS_TOXICITY,Injection-Site / Infusion,1,2.78,847,905.59,infusion related reaction,0,,anti-il-12/23[AACT],sb17[AACT]; ust[AACT]
+ustekinumab,CHEMBL1201835,IL-12/23,IL-12/23p40,Reference,36,339.8168642545643,ORGAN_OR_CLASS_TOXICITY,Lymphoma / Malignancy,1,2.78,320,413.49,basal cell carcinoma,0,,anti-il-12/23[AACT],sb17[AACT]; ust[AACT]
+ustekinumab,CHEMBL1201835,IL-12/23,IL-12/23p40,Reference,36,339.8168642545643,ORGAN_OR_CLASS_TOXICITY,Other Organ / Systemic,6,16.67,2987,988.01,pericarditis,0,,anti-il-12/23[AACT],sb17[AACT]; ust[AACT]
+ustekinumab,CHEMBL1201835,IL-12/23,IL-12/23p40,Reference,36,339.8168642545643,ORGAN_OR_CLASS_TOXICITY,Serious / Opportunistic / Other Infection,3,8.33,2220,834.37,lower respiratory tract infection,0,,anti-il-12/23[AACT],sb17[AACT]; ust[AACT]
+adalimumab,CHEMBL1201580,TNFi,TNF-alpha,Reference,14,6393.15005089459,INDICATION_OR_ADMIN_CONFOUNDING,Indication / Underlying Disease,5,35.71,119250,31620.46,rheumatoid arthritis,3,etanercept[AACT]; golimumab[AACT]; infliximab[AACT],anti-tnf[AACT]; tnfi[AACT],ada[AACT]; tnfi[AACT]
+adalimumab,CHEMBL1201580,TNFi,TNF-alpha,Reference,14,6393.15005089459,INDICATION_OR_ADMIN_CONFOUNDING,Indication / Underlying IBD,1,7.14,9333,8385.86,crohn's disease,3,etanercept[AACT]; golimumab[AACT]; infliximab[AACT],anti-tnf[AACT]; tnfi[AACT],ada[AACT]; tnfi[AACT]
+adalimumab,CHEMBL1201580,TNFi,TNF-alpha,Reference,14,6393.15005089459,ORGAN_OR_CLASS_TOXICITY,Injection-Site / Infusion,7,50.0,127236,33452.9,injection site pain,3,etanercept[AACT]; golimumab[AACT]; infliximab[AACT],anti-tnf[AACT]; tnfi[AACT],ada[AACT]; tnfi[AACT]
+adalimumab,CHEMBL1201580,TNFi,TNF-alpha,Reference,14,6393.15005089459,ORGAN_OR_CLASS_TOXICITY,Serious / Opportunistic / Other Infection,1,7.14,13404,6680.25,nasopharyngitis,3,etanercept[AACT]; golimumab[AACT]; infliximab[AACT],anti-tnf[AACT]; tnfi[AACT],ada[AACT]; tnfi[AACT]
