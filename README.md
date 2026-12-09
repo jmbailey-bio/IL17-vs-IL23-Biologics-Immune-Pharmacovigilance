@@ -1,5 +1,7 @@
 # Comparative Pharmacovigilance and FDA Label Alignment of IL-17 Versus IL-23 Biologics Across Immune-Mediated Inflammatory Diseases
 
+Not yet passed internal AI review.
+
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24943469.svg)](https://doi.org/10.5281/zenodo.24943469)
 [![Verified Reproducible](https://github.com/jmbailey-bio/IL17-vs-IL23-Biologics-Immune-Pharmacovigilance/actions/workflows/verify.yml/badge.svg)](https://github.com/jmbailey-bio/IL17-vs-IL23-Biologics-Immune-Pharmacovigilance/actions/workflows/verify.yml)
 
